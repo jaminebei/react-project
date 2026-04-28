@@ -1,0 +1,35 @@
+.campus {
+  margin: 80px auto;
+  width: 90%;
+  text-align: center;
+}
+
+.gallery {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.gallery img {
+  width: 23%;
+  border-radius: 10px;
+  
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 1024px) {
+  .gallery img {
+    max-width: 48%;
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery img {
+    max-width: 100%;
+  }
+}
+
